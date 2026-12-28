@@ -1,0 +1,2 @@
+# Onn Control Center
+Herramienta de escritorio en español para gestionar el Onn familiar autorizado por WiFi. Prioriza el inventario del perfil activo, instalación local con confirmación, diagnóstico y alternativas para Android TV. Al seleccionar una app consulta GitHub y F-Droid por categoría o nombre y Google Play por alternativa. No enviar registros ni inventarios a la nube. Guardar únicamente nombres e iconos localmente. El mando se abre en una ventana propia.

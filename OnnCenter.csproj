@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <Target Name="CompileIcons" BeforeTargets="PrepareForBuild" Inputs="Icons.java;icons-build.ps1" Outputs="obj/icons/classes.dex">
+    <Exec Command="pwsh -NoProfile -File icons-build.ps1" />
+  </Target>
+  <ItemGroup>
+    <None Include="obj/icons/classes.dex" Link="icons.dex" CopyToOutputDirectory="PreserveNewest"/>
+    <None Include="obj/board/Cartelera.apk" Link="Cartelera.apk" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+  <Target Name="BuildCartelera" BeforeTargets="PrepareForBuild" Inputs="Cartelera/AndroidManifest.xml;Cartelera/Board.java;Cartelera/build.ps1" Outputs="obj/board/Cartelera.apk">
+    <Exec Command="pwsh -NoProfile -File Cartelera/build.ps1"/>
+  </Target>
+</Project>

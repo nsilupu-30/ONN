@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.pdb
+entrega/OnnControlCenter-win-x64/
+entrega/OnnControlCenter-win-x64.zip
